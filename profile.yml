@@ -1,0 +1,22 @@
+# Edit this file only. README.md and assets/ are rebuilt from it.
+username: ShreyasRaichur
+name: Shreyas Raichur
+tagline: I build ML pipelines in Python and C++.
+city: ""        # empty fields are hidden
+org: ""         # college, company or "Independent"
+pills: [Python, C++, Entity resolution]
+stack:
+  Languages: [Python, C++]
+  ML: [LightGBM, PyTorch, scikit-learn, Transformers]
+  Matching: [FAISS, RapidFuzz, NetworkX]
+  Data: [pandas, NumPy, SciPy]
+project:
+  title: Business entity resolution
+  repo: amazon-ml-challenge-entity-resolution
+  summary: Matches noisy business records across three sources. Built for the Amazon ML Challenge.
+  steps: [3 sources, C++ blocking, LightGBM scoring, Graph resolver, Matches]
+# Hand-picked entries. Your newest public commits are merged in automatically.
+milestones:
+  - {hash: d115a10, date: 2026-09-27, ref: main, text: "Python 3.13 upgrade, sorting fixes, workflow report"}
+  - {hash: d629d5f, date: 2026-09-26, ref: matching, text: "Dual-channel index and tripartite cross-checks"}
+  - {hash: 046062b, date: 2026-09-26, ref: init, text: "First entity resolution pipeline with C++ core"}
