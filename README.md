@@ -30,6 +30,8 @@ Matches noisy business records across three sources. Built for the Amazon ML Cha
 **Recent work**
 
 - `d115a10` Python 3.13 upgrade, sorting fixes, workflow report (Sep 2026)
+- `aa81d34` fix(engine): purge acronym collisions, soften cross-target discard, and enforce deterministic random seeding (Sep 2026)
+- `9cb2278` fix(pipeline): resolve threshold passthrough bug, add address locality matching and singleton protection in C++ (Sep 2026)
 - `d629d5f` Dual-channel index and tripartite cross-checks (Sep 2026)
 - `046062b` First entity resolution pipeline with C++ core (Sep 2026)
 
